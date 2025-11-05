@@ -1,0 +1,25 @@
+body{
+    background: #003;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    background: rgb(5, 5, 84);
+    padding: 20px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+form input{
+    background: #003;
+    border: none;
+    outline: none;
+    color:white;
+    padding: 5px 10px;
+    width: 200px;
+    flex-grow:1;
+    
+}
